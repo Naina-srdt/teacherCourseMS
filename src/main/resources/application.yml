@@ -1,0 +1,13 @@
+
+spring:
+  application:
+    name: TeacherCourseManagement
+  datasource:
+    url: jdbc:mysql://3.111.134.254:3306/Library_System
+    username: remoteadmin
+    password: $Srdt@217#
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
